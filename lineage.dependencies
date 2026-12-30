@@ -6,7 +6,7 @@
   {
     "repository": "android_device_xiaomi_duchamp-kernels",
     "target_path": "device/xiaomi/duchamp-kernels"
-  }
+  },
   {
     "repository": "android_hardware_mediatek",
     "target_path": "hardware/mediatek"
@@ -14,5 +14,5 @@
   {
     "repository": "android_hardware_xiaomi",
     "target_path": "hardware/xiaomi"
-  },
+  }
 ]
